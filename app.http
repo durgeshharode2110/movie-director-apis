@@ -1,0 +1,35 @@
+GET http://localhost:5003/movies/
+
+###
+
+POST http://localhost:5003/movies/
+Content-Type: application/json
+
+{
+  "directorId": 6,
+  "movieName": "Jurassic Park",
+  "leadActor": "Jeff Goldblum"
+}
+
+###
+GET http://localhost:5003/movies/46/
+
+### 
+PUT http://localhost:5003/movies/115/ 
+Content-Type: application/json
+
+{
+  "directorId": 24,
+  "movieName": "Thor",
+  "leadActor": "Christopher Hemsworth"
+}
+
+###
+DELETE http://localhost:5003/movies/113/ 
+
+###
+GET http://localhost:5003/directors/
+
+
+###
+GET http://localhost:5003/directors/46/movies/
